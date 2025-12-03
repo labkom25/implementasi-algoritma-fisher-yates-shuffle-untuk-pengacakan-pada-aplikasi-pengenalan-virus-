@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\VLearning\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{00F2FE3D-ED30-029C-5E14-04856F9E49B1}|Assembly-CSharp.csproj|d:\\vlearning\\assets\\script\\marker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00F2FE3D-ED30-029C-5E14-04856F9E49B1}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\marker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00F2FE3D-ED30-029C-5E14-04856F9E49B1}|Assembly-CSharp.csproj|D:\\VLearning\\assets\\script\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00F2FE3D-ED30-029C-5E14-04856F9E49B1}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "marker.cs",
+              "DocumentMoniker": "D:\\VLearning\\Assets\\Script\\marker.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\marker.cs",
+              "ToolTip": "D:\\VLearning\\Assets\\Script\\marker.cs",
+              "RelativeToolTip": "Assets\\Script\\marker.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T10:41:20.158Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "login.cs",
+              "DocumentMoniker": "D:\\VLearning\\Assets\\Script\\login.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\login.cs",
+              "ToolTip": "D:\\VLearning\\Assets\\Script\\login.cs",
+              "RelativeToolTip": "Assets\\Script\\login.cs",
+              "ViewState": "AgIAAH8AAAAAAAAAAAAIwJ8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T10:34:00.569Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
